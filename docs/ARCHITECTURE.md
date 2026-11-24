@@ -7,6 +7,7 @@
 | Fast RGB scene reconstruction | `synctwin/offline/reconstruction/vggt.py` |
 | Multi-view 2D segmentation | `synctwin/offline/segmentation/` |
 | Mask expansion and 3D projection | `synctwin/offline/geometry/stages/projection/` |
+| Replayable mask-to-3D example | `synctwin/demos/offline_multiview_segmentation_demo.py` |
 | Opening/rim detection | `synctwin/offline/geometry/stages/opening/` |
 | Support-plane denoising and cavity fill | `synctwin/offline/geometry/stages/denoising/` |
 | Metric scale conversion | `synctwin/offline/calibration/` |

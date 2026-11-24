@@ -26,6 +26,7 @@ source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -e .
 synctwin-demo
+synctwin-offline-demo
 synctwin-assets
 ```
 
@@ -143,10 +144,12 @@ motion planning.
 ./scripts/verify_install.sh
 ```
 
-The script checks installed requirements, compiles the package, runs all unit
-tests, executes the hardware-free demo, validates bundled assets, and checks
-the public online entry point. See [VERIFICATION.md](VERIFICATION.md) for the
-latest clean-install result and hardware-dependent validation boundaries.
+The script checks installed requirements, compiles the package, executes both
+hardware-free demos, and validates bundled assets. A minimal installation runs
+the six base-package tests; an environment containing OpenCV, Open3D, and
+PyTorch automatically runs all 25 tests and checks the public online entry
+point. See [VERIFICATION.md](VERIFICATION.md) for the latest clean-install
+result and hardware-dependent validation boundaries.
 
 Camera/model preflight:
 

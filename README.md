@@ -41,6 +41,33 @@ and segmented object cloud to `outputs/demo_pointcloud_segmentation/`.
 Inspect `scene.ply` and `object_segment.ply` with Open3D, MeshLab, or
 CloudCompare.
 
+The repository also includes a trimmed example retained from the original
+offline construction data. It projects six object masks into the reconstructed
+scene and intersects their selections:
+
+```bash
+./scripts/run_offline_segmentation_demo.sh --highlight
+```
+
+This writes the extracted object cloud, a highlighted full scene, and a JSON
+run summary to `outputs/offline_multiview_segmentation/`. The default run is a
+reproducible check: 101,181 of 1,207,458 scene points are selected. Only the
+scene, masks, and camera parameters required by this example are packaged;
+source photographs and the 93 MB VGGT prediction archive are omitted.
+
+Re-extract the object from any aligned point cloud and mask with the standalone
+one-command tool:
+
+```bash
+./scripts/segment_pointcloud_with_mask.sh \
+  outputs/demo_pointcloud_segmentation/scene.ply \
+  outputs/demo_pointcloud_segmentation/mask.png --highlight
+```
+
+Organized clouds need no calibration. Sparse/unorganized clouds require camera
+intrinsics so their 3D points can be projected into the mask; see
+[the usage guide](docs/USAGE.md#single-view-point-cloud--mask-extraction).
+
 ## Install external models
 
 Model source trees and checkpoints are intentionally excluded from this
@@ -66,6 +93,8 @@ or commercial use.
 | Path | Purpose |
 |---|---|
 | `synctwin/demos/pointcloud_segmentation_demo.py` | Deterministic RGB-D point-cloud demo |
+| `scripts/run_offline_segmentation_demo.sh` | Bundled six-view mask-to-3D segmentation demo |
+| `scripts/segment_pointcloud_with_mask.sh` | One-command 3D point-cloud extraction from a 2D mask |
 | `synctwin/offline/reconstruction/vggt.py` | External VGGT → scene GLB, cameras, processed views |
 | `synctwin/offline/segmentation/` | External SAM 2 → multi-view object masks |
 | `synctwin/offline/geometry/run_pipeline.py` | 3D extraction, rim processing, denoising |

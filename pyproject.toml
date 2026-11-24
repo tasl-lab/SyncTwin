@@ -32,6 +32,8 @@ dev = ["pytest>=8,<10"]
 synctwin-demo = "synctwin.demos.pointcloud_segmentation_demo:main"
 synctwin-assets = "synctwin.memory_bank.validate_assets:main"
 synctwin-online = "synctwin.online.run_pipeline:main"
+synctwin-segment-mask = "synctwin.offline.segmentation.segment_pointcloud_with_mask:main"
+synctwin-offline-demo = "synctwin.demos.offline_multiview_segmentation_demo:main"
 
 [tool.setuptools.packages.find]
 include = ["synctwin*"]
@@ -42,6 +44,12 @@ include = ["synctwin*"]
   "objects/*/*.obj",
   "objects/*/*.ply",
   "objects/*/*.stl",
+]
+"synctwin.demos" = [
+  "data/offline_multiview/*.glb",
+  "data/offline_multiview/*.npz",
+  "data/offline_multiview/masks/object1/*.png",
+  "data/offline_multiview/README.md",
 ]
 
 [tool.pytest.ini_options]

@@ -26,6 +26,99 @@ RGB + aligned depth + camera intrinsics + 2D mask
           scene.ply        object_segment.ply
 ```
 
+### Single-view point cloud + mask extraction
+
+To extract object points from an existing aligned PLY and binary/grayscale
+mask, run:
+
+```bash
+./scripts/segment_pointcloud_with_mask.sh \
+  outputs/demo_pointcloud_segmentation/scene.ply \
+  outputs/demo_pointcloud_segmentation/mask.png \
+  --highlight
+```
+
+The default object PLY, highlighted scene PLY, and JSON summary are written to
+`outputs/pointcloud_mask_segmentation/`. The command automatically uses
+**organized mode** when the PLY contains one row-major point per mask pixel.
+
+For a sparse or unorganized camera-frame cloud, provide the camera intrinsics:
+
+```bash
+./scripts/segment_pointcloud_with_mask.sh \
+  data/frame/full_pointcloud.ply \
+  data/frame/object_1_mask.png \
+  --mode project \
+  --fx 387.0 --fy 387.0 --cx 320.0 --cy 240.0 \
+  --output outputs/frame/object_1.ply \
+  --highlight
+```
+
+Instead of four numbers, `--intrinsics camera.json` accepts `fx`, `fy`, and
+`cx`/`cy` (or RealSense `ppx`/`ppy`). A nested demo `summary.json` is also
+accepted. If the cloud is in world coordinates, pass a JSON 4×4
+world-to-camera matrix:
+
+```json
+{
+  "world_to_camera": [
+    [1, 0, 0, 0],
+    [0, 1, 0, 0],
+    [0, 0, 1, 0],
+    [0, 0, 0, 1]
+  ]
+}
+```
+
+```bash
+./scripts/segment_pointcloud_with_mask.sh scene_world.ply mask.png \
+  --intrinsics camera.json --world-to-camera world_to_camera.json
+```
+
+A 2D mask alone does not define a correspondence for an arbitrary 3D cloud.
+Projection mode therefore requires the mask's original camera intrinsics and
+the correct point-cloud coordinate frame. Use the multi-view pipeline in B4
+for VGGT scenes with multiple masks and camera poses.
+
+### Bundled offline multi-view example
+
+The public repository includes a compact subset of the original
+`Offline-Build/seg_pointclouds/data` example. Run all six masks against its
+reconstructed scene with one command:
+
+```bash
+./scripts/run_offline_segmentation_demo.sh --highlight
+```
+
+The base installation is sufficient; SAM 2 and VGGT are not needed because
+their scene, masks, and camera outputs are already provided. The command writes
+`object1.ply`, `object1_highlighted.ply`, and `object1.json` under
+`outputs/offline_multiview_segmentation/`. With the default iPhone intrinsics,
+zero mask margin, and intersection fusion, it selects 101,181 of 1,207,458
+points.
+
+The important controls are:
+
+```bash
+# Allow camera-pose/mask uncertainty by expanding every mask.
+./scripts/run_offline_segmentation_demo.sh --mask-margin 150
+
+# Select points covered by any view instead of every view.
+./scripts/run_offline_segmentation_demo.sh --fusion union
+
+# Run the same adapter on another compatible data directory.
+./scripts/run_offline_segmentation_demo.sh \
+  --pointcloud data/my_scene/scene.glb \
+  --cameras data/my_scene/cameras.npz \
+  --masks data/my_scene/masks/object1 \
+  --output outputs/my_scene/object1.ply
+```
+
+`cameras.npz` must contain `extrinsic` with shape `(N, 3, 4)` and `intrinsic`
+with shape `(N, 3, 3)`; mask filenames are read in sorted order. The compact
+example intentionally excludes the original RGB photographs and the full VGGT
+prediction archive because neither is needed to replay 3D extraction.
+
 ## B. Offline object-asset construction
 
 ### B1. Capture multi-view images

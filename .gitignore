@@ -9,6 +9,7 @@ third_party/
 
 # Runtime outputs and local camera/calibration artifacts.
 outputs/
+local_assets/
 synctwin/offline/**/results/
 synctwin/offline/**/output/
 synctwin/offline/segmentation/croped_images/
