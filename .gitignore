@@ -1,0 +1,36 @@
+# Downloaded models and external source trees.
+weights/
+third_party/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+
+# Runtime outputs and local camera/calibration artifacts.
+outputs/
+synctwin/offline/**/results/
+synctwin/offline/**/output/
+synctwin/offline/segmentation/croped_images/
+synctwin/offline/segmentation/prepared_images/
+synctwin/offline/segmentation/masks/
+*.bag
+*.rosbag
+*.log
+
+# Local paper/preprint and editor settings.
+RA_L__SyncTwin.pdf
+.idea/
+.vscode/
+
+# Python/tooling and desktop metadata.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+.DS_Store

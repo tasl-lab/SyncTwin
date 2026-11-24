@@ -1,0 +1,1 @@
+"""Core online synchronization pipeline."""

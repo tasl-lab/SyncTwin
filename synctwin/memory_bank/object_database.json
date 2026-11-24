@@ -1,0 +1,177 @@
+{
+  "metadata": {
+    "version": "1.2",
+    "description": "物体记忆库数据库",
+    "total_objects": 6,
+    "generated_by": "curated SyncTwin release asset manifest"
+  },
+  "objects": [
+    {
+      "id": 1,
+      "name": "Bottle World Mm",
+      "description": "3D object: Bottle World Mm",
+      "pointcloud_path": "objects/bottle/complete_mm.ply",
+      "vhacd_path": "objects/bottle/collision_mesh_mm.obj",
+      "downsampled_path": "objects/bottle/model_3mm.ply",
+      "stl_path": "objects/bottle/visual_mesh_mm.stl",
+      "model_voxel_size_mm": 3.0,
+      "reference_check": {
+        "status": "pointcloud_and_mesh_centered",
+        "pointcloud_centroid_mm": [0.0, 0.0, 0.0],
+        "pointcloud_bbox_center_mm": [4.568753, 16.592403, 15.423923],
+        "mesh_vertex_centroid_mm": [0.035248, -0.188756, -0.060055],
+        "mesh_bbox_center_mm": [-0.648468, 2.316864, 12.576218],
+        "pointcloud_origin_at_centroid": true,
+        "mesh_aligned_with_pointcloud": true
+      }
+    },
+    {
+      "id": 2,
+      "name": "Chips Can",
+      "description": "Chips can scan and aligned mesh (millimetres)",
+      "pointcloud_path": "objects/chips_can/complete_mm.ply",
+      "vhacd_path": "objects/chips_can/visual_mesh_mm.stl",
+      "downsampled_path": "objects/chips_can/model_3mm.ply",
+      "stl_path": "objects/chips_can/visual_mesh_mm.stl",
+      "model_voxel_size_mm": 3.0,
+      "mesh_is_vhacd": false,
+      "reference_check": {
+        "status": "pointcloud_and_mesh_aligned",
+        "alignment_method": "bbox_initialization_and_robust_point_to_plane_icp",
+        "source_mesh": "objects/chips_can/source_mesh_mm.stl",
+        "alignment_transform_from_original": [
+          [0.999633462, -0.017897136, 0.020313413, -214.167051],
+          [0.017906984, 0.999839611, -0.000303037, 111.046342],
+          [-0.020304732, 0.000666678, 0.999793615, -602.710297],
+          [0.0, 0.0, 0.0, 1.0]
+        ],
+        "pointcloud_centroid_mm": [0.0, 0.0, 0.0],
+        "pointcloud_bbox_center_mm": [0.043434, 4.669779, 4.668147],
+        "mesh_vertex_centroid_mm": [-1.557424, -3.20231, -5.62021],
+        "mesh_surface_centroid_mm": [-0.837477, -2.16841, -1.409071],
+        "mesh_bbox_center_mm": [-0.43692, 5.116318, 5.550575],
+        "point_to_mesh_distance_mm": {"mean": 1.656521, "median": 1.481205, "p95": 3.561741},
+        "pointcloud_origin_at_centroid": true,
+        "mesh_aligned_with_pointcloud": true
+      }
+    },
+    {
+      "id": 3,
+      "name": "Cookie Box",
+      "description": "Cookie box scan and aligned mesh (millimetres)",
+      "pointcloud_path": "objects/cookie_box/complete_mm.ply",
+      "vhacd_path": "objects/cookie_box/visual_mesh_mm.stl",
+      "downsampled_path": "objects/cookie_box/model_5mm.ply",
+      "stl_path": "objects/cookie_box/visual_mesh_mm.stl",
+      "model_voxel_size_mm": 5.0,
+      "mesh_is_vhacd": false,
+      "reference_check": {
+        "status": "pointcloud_and_mesh_aligned",
+        "alignment_method": "bbox_initialization_and_robust_point_to_plane_icp",
+        "source_mesh": "objects/cookie_box/source_mesh_mm.stl",
+        "alignment_transform_from_original": [
+          [0.999991447, -0.001243436, 0.003944644, 139.806993],
+          [0.001228236, 0.999991821, 0.003853419, 96.801463],
+          [-0.003949403, -0.003848541, 0.999984795, -615.817531],
+          [0.0, 0.0, 0.0, 1.0]
+        ],
+        "pointcloud_centroid_mm": [0.0, 0.0, 0.0],
+        "pointcloud_bbox_center_mm": [-5.406842, 4.577353, 7.415776],
+        "mesh_vertex_centroid_mm": [1.626287, 4.061392, 6.188365],
+        "mesh_surface_centroid_mm": [-6.216535, -0.815167, 2.977755],
+        "mesh_bbox_center_mm": [-5.361584, 4.668434, 7.985802],
+        "point_to_mesh_distance_mm": {"mean": 1.643344, "median": 1.400756, "p95": 4.688759},
+        "pointcloud_origin_at_centroid": true,
+        "mesh_aligned_with_pointcloud": true
+      }
+    },
+    {
+      "id": 4,
+      "name": "Ketchup",
+      "description": "Ketchup scan and aligned mesh (millimetres)",
+      "pointcloud_path": "objects/ketchup/complete_mm.ply",
+      "vhacd_path": "objects/ketchup/visual_mesh_mm.stl",
+      "downsampled_path": "objects/ketchup/model_3mm.ply",
+      "stl_path": "objects/ketchup/visual_mesh_mm.stl",
+      "model_voxel_size_mm": 3.0,
+      "mesh_is_vhacd": false,
+      "reference_check": {
+        "status": "pointcloud_and_mesh_aligned",
+        "alignment_method": "bbox_initialization_and_robust_point_to_plane_icp",
+        "source_mesh": "objects/ketchup/source_mesh_mm.stl",
+        "alignment_transform_from_original": [
+          [0.9999738, -0.007234831, -0.000236955, -1.686291],
+          [0.007235364, 0.999971114, 0.002328321, -84.880086],
+          [0.000220103, -0.002329974, 0.999997261, -436.829434],
+          [0.0, 0.0, 0.0, 1.0]
+        ],
+        "pointcloud_centroid_mm": [0.0, 0.0, 0.0],
+        "pointcloud_bbox_center_mm": [-1.719887, -0.009445, 0.146036],
+        "mesh_vertex_centroid_mm": [0.425311, 0.430747, 2.094112],
+        "mesh_surface_centroid_mm": [-1.057842, 2.293791, -0.128201],
+        "mesh_bbox_center_mm": [-1.269768, 1.958895, 1.282425],
+        "point_to_mesh_distance_mm": {"mean": 1.57579, "median": 1.375456, "p95": 3.904649},
+        "pointcloud_origin_at_centroid": true,
+        "mesh_aligned_with_pointcloud": true
+      }
+    },
+    {
+      "id": 5,
+      "name": "Large Box",
+      "description": "Large box scan and ICP-refined mesh (millimetres)",
+      "pointcloud_path": "objects/large_box/complete_mm.ply",
+      "vhacd_path": "objects/large_box/visual_mesh_mm.stl",
+      "downsampled_path": "objects/large_box/model_6mm.ply",
+      "stl_path": "objects/large_box/visual_mesh_mm.stl",
+      "model_voxel_size_mm": 6.0,
+      "mesh_is_vhacd": false,
+      "reference_check": {
+        "status": "pointcloud_and_mesh_aligned",
+        "alignment_method": "identity_initialization_and_robust_point_to_plane_icp",
+        "alignment_transform_from_original": [
+          [0.999998611, -0.000966576, -0.001357484, 0.872546],
+          [0.000967243, 0.999999412, 0.000490764, 2.353258],
+          [0.001357009, -0.000492076, 0.999998958, 1.516557],
+          [0.0, 0.0, 0.0, 1.0]
+        ],
+        "pointcloud_centroid_mm": [0.0, 0.0, 0.0],
+        "pointcloud_bbox_center_mm": [23.933729, -1.897127, 20.384112],
+        "mesh_vertex_centroid_mm": [0.644302, 2.293823, 1.364156],
+        "mesh_surface_centroid_mm": [5.561858, -0.975899, 8.105248],
+        "mesh_bbox_center_mm": [35.785172, -1.844719, 28.810738],
+        "point_to_mesh_distance_mm": {"mean": 1.345687, "median": 1.133822, "p95": 3.431874},
+        "pointcloud_origin_at_centroid": true,
+        "mesh_aligned_with_pointcloud": true
+      }
+    },
+    {
+      "id": 6,
+      "name": "Shelf",
+      "description": "Shelf scan and validated aligned mesh (millimetres)",
+      "pointcloud_path": "objects/shelf/complete_mm.ply",
+      "vhacd_path": "objects/shelf/visual_mesh_mm.stl",
+      "downsampled_path": "objects/shelf/model_12mm.ply",
+      "stl_path": "objects/shelf/visual_mesh_mm.stl",
+      "model_voxel_size_mm": 12.0,
+      "mesh_is_vhacd": false,
+      "reference_check": {
+        "status": "pointcloud_and_mesh_aligned",
+        "alignment_method": "already_aligned_identity_copy",
+        "alignment_transform_from_original": [
+          [1.0, 0.0, 0.0, 0.0],
+          [0.0, 1.0, 0.0, 0.0],
+          [0.0, 0.0, 1.0, 0.0],
+          [0.0, 0.0, 0.0, 1.0]
+        ],
+        "pointcloud_centroid_mm": [0.0, 0.0, 0.0],
+        "pointcloud_bbox_center_mm": [35.390584, -1.255619, 22.931081],
+        "mesh_vertex_centroid_mm": [-28.287634, -0.113165, -21.128453],
+        "mesh_surface_centroid_mm": [0.845548, -2.003599, -5.30025],
+        "mesh_bbox_center_mm": [39.221863, -9.385445, 19.340408],
+        "point_to_mesh_distance_mm": {"mean": 2.019457, "median": 1.306521, "p95": 6.497685},
+        "pointcloud_origin_at_centroid": true,
+        "mesh_aligned_with_pointcloud": true
+      }
+    }
+  ]
+}

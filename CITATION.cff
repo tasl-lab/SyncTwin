@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use SyncTwin, please cite the IEEE RA-L paper."
+title: "SyncTwin: Fast Digital Twin Construction and Synchronization for Safe Robotic Manipulation"
+type: software
+authors:
+  - given-names: Ruopeng
+    family-names: Huang
+  - given-names: Boyu
+    family-names: Yang
+  - given-names: Wenlong
+    family-names: Gui
+  - given-names: Jeremy
+    family-names: Morgan
+  - given-names: Erdem
+    family-names: Bıyık
+  - given-names: Jiachen
+    family-names: Li
+url: "https://github.com/tasl-lab/SyncTwin"
+preferred-citation:
+  type: article
+  title: "SyncTwin: Fast Digital Twin Construction and Synchronization for Safe Robotic Manipulation"
+  journal: "IEEE Robotics and Automation Letters"
+  year: 2026
+  authors:
+    - given-names: Ruopeng
+      family-names: Huang
+    - given-names: Boyu
+      family-names: Yang
+    - given-names: Wenlong
+      family-names: Gui
+    - given-names: Jeremy
+      family-names: Morgan
+    - given-names: Erdem
+      family-names: Bıyık
+    - given-names: Jiachen
+      family-names: Li

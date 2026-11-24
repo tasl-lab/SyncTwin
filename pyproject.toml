@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synctwin"
+version = "0.1.0"
+description = "Synchronized digital twins from RGB-D perception"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "SyncTwin authors"}]
+license = "BSD-3-Clause"
+license-files = ["LICENSE", "LICENSES/*.txt"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+]
+dependencies = [
+  "numpy>=1.26,<3",
+  "pillow>=10,<13",
+  "trimesh>=4.5,<5",
+]
+
+[project.urls]
+Homepage = "https://github.com/tasl-lab/SyncTwin"
+Repository = "https://github.com/tasl-lab/SyncTwin"
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+synctwin-demo = "synctwin.demos.pointcloud_segmentation_demo:main"
+synctwin-assets = "synctwin.memory_bank.validate_assets:main"
+synctwin-online = "synctwin.online.run_pipeline:main"
+
+[tool.setuptools.packages.find]
+include = ["synctwin*"]
+
+[tool.setuptools.package-data]
+"synctwin.memory_bank" = [
+  "object_database.json",
+  "objects/*/*.obj",
+  "objects/*/*.ply",
+  "objects/*/*.stl",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

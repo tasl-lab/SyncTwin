@@ -1,0 +1,1 @@
+"""FoundationPose sidecar integration."""

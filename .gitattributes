@@ -1,0 +1,6 @@
+*.obj -diff
+*.ply -diff
+*.stl -diff
+*.glb -diff
+*.npy -diff
+*.npz -diff
