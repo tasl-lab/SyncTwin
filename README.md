@@ -151,7 +151,6 @@ FoundationPose, Isaac Sim, and cuRobo commands are in
   author  = {Huang, Ruopeng and Yang, Boyu and Gui, Wenlong and Morgan, Jeremy
              and Bıyık, Erdem and Li, Jiachen},
   journal = {IEEE Robotics and Automation Letters},
-  year    = {2026},
-  note    = {Accepted}
+  year    = {2026}
 }
 ```
