@@ -3,10 +3,17 @@
 **Fast digital-twin construction and synchronization for safe robotic
 manipulation.**
 
+[Project Website](https://sync-twin.github.io/) ·
+[Paper (PDF)](https://sync-twin.github.io/static/pdfs/synctwin.pdf) ·
+[IEEE Xplore](https://doi.org/10.1109/LRA.2026.3752338) ·
+[arXiv](https://arxiv.org/abs/2601.09920) ·
+[Video](https://www.youtube.com/watch?v=vbVTZYMYg38) ·
+[Code](https://github.com/tasl-lab/SyncTwin) ·
+[TASL](https://tasl-lab.github.io/)
+
 SyncTwin builds reusable object geometry from multi-view RGB images, then
 synchronizes those assets with a live RGB-D scene. The released pipeline
-follows the two stages in the accepted IEEE Robotics and Automation Letters
-paper:
+follows the two stages in the IEEE Robotics and Automation Letters paper:
 
 1. **Offline construction:** VGGT reconstruction, SAM 2 multi-view masks,
    mask-guided point-cloud extraction, opening/rim processing, support-plane
@@ -19,7 +26,8 @@ paper:
 
 > Paper: *SyncTwin: Fast Digital Twin Construction and Synchronization for
 > Safe Robotic Manipulation*, R. Huang, B. Yang, W. Gui, J. Morgan, E. Bıyık,
-> and J. Li, accepted to IEEE RA-L (2026).
+> and J. Li, IEEE RA-L (Early Access, 2026),
+> [doi:10.1109/LRA.2026.3752338](https://doi.org/10.1109/LRA.2026.3752338).
 
 [Installation](docs/INSTALL.md) · [End-to-end usage](docs/USAGE.md) ·
 [Architecture](docs/ARCHITECTURE.md) · [Verified setup](docs/VERIFICATION.md)
@@ -151,6 +159,7 @@ FoundationPose, Isaac Sim, and cuRobo commands are in
   author  = {Huang, Ruopeng and Yang, Boyu and Gui, Wenlong and Morgan, Jeremy
              and Bıyık, Erdem and Li, Jiachen},
   journal = {IEEE Robotics and Automation Letters},
-  year    = {2026}
+  year    = {2026},
+  doi     = {10.1109/LRA.2026.3752338}
 }
 ```
