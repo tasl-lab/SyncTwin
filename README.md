@@ -4,10 +4,7 @@
 manipulation.**
 
 [Project Website](https://sync-twin.github.io/) ·
-[Paper (PDF)](https://sync-twin.github.io/static/pdfs/synctwin.pdf) ·
-[IEEE Xplore](https://doi.org/10.1109/LRA.2026.3752338) ·
 [arXiv](https://arxiv.org/abs/2601.09920) ·
-[Video](https://www.youtube.com/watch?v=vbVTZYMYg38) ·
 [Code](https://github.com/tasl-lab/SyncTwin) ·
 [TASL](https://tasl-lab.github.io/)
 
